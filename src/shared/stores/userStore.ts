@@ -15,7 +15,7 @@ import {
 
 // A check that is not forced runs at most this often (decision 2026-12-11, the same rule as roles).
 const MIN_INTERVAL_MS = 10 * 60_000
-// A hatchery has about 20 staff: one page. The loop only guards a larger organization.
+// A hotel has a small staff: one page. The loop only guards a larger organization.
 const PAGE_SIZE = 100
 const MAX_PAGES = 20
 

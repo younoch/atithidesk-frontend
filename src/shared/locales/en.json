@@ -387,7 +387,7 @@
   "auth": {
     "login": {
       "title": "Log in",
-      "appName": "অতিথি ডেস্ক",
+      "appName": "Atithi Desk",
       "subtitle": "Hotel management system",
       "username": "Username",
       "usernamePlaceholder": "Username",
